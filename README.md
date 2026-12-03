@@ -1,3 +1,5 @@
+[![proxys.app: Proxy Móvel brasileiro dedicado](assets/banner.png)](https://proxys.app)
+
 # API Proxy Go: Proxy Móvel brasileiro (proxys.app)
 
 [English](README.en.md)
